@@ -1,4 +1,2 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://highlevellogic.github.io/achieve/sitemap.xml
